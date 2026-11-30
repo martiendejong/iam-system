@@ -2,7 +2,7 @@
 # Needs .NET 10 SDK, Node.js 22, and git (for the Hazina project reference).
 # Hazina.Security.ApiKeys is a ProjectReference resolved from HAZINA_ROOT; we
 # clone the repo here the same way the CI workflow does (see .github/workflows/ci.yml).
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl gnupg git \
     && curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
